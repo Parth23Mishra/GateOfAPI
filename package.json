@@ -1,0 +1,18 @@
+{
+  "name": "gateofapi",
+  "version": "1.0.0",
+  "description": "API Gateway with dynamic proxy routing",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node gateway.js",
+    "dev": "node gateway.js"
+  },
+  "keywords": ["gateway", "proxy", "microservices", "api-gateway"],
+  "author": "Parth Mishra",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "http-proxy-middleware": "^2.0.6"
+  }
+}

@@ -1,0 +1,40 @@
+[
+  {
+    "context": "/api/user",
+    "target": "google.com",
+    "pathRewrite": {
+      "^/api/user": "/user"
+    },
+    "methods": [
+      "GET",
+      "POST",
+      "PUT"
+    ],
+    "secure": false,
+    "changeOrigin": true
+  },
+  {
+    "context": "/api/test",
+    "target": "https://httpbin.org",
+    "pathRewrite": {
+      "^/api/test": ""
+    },
+    "methods": [
+      "GET"
+    ],
+    "secure": false,
+    "changeOrigin": true
+  },
+  {
+    "context": "/api/github",
+    "target": "https://api.github.com",
+    "pathRewrite": {
+      "^/api/github": ""
+    },
+    "methods": [
+      "GET"
+    ],
+    "secure": true,
+    "changeOrigin": true
+  }
+]
